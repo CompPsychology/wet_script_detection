@@ -18,7 +18,7 @@ The pipeline has three parts:
  
 | File | Description |
 |------|-------------|
-| `script_adherence.ipynb` | Full pipeline: data loading, text-similarity CV, LLM baselines, analysis |
+| `script_detection.ipynb` | Full pipeline: data loading, text-similarity CV, LLM baselines, analysis |
 | `prompt.py` | System prompt used for LLM baselines |
 
 ## Setup
